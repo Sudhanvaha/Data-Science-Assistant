@@ -52,5 +52,19 @@ data_loader_agent=Agent(
 
 
 
+#File manager agent
+file_manager_agent = Agent(
+    id="file-manager-agent",
+    name="File Manager Agent",
+    model=model,
+    role="Manages Filesystem",
+    instructions=["You are an expert File Management Agent",
+                  "Your task is to list down files when asked to do it",
+                  "you can also read and write files",
+                  "make sure to never read csv files, you can only list them"],
+    tools=[FileTools(base_dir=base_dir)]
+)
+
+
 if __name__=="__main__":
     data_loader_agent.cli_app()
