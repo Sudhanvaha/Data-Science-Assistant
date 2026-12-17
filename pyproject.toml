@@ -1,0 +1,23 @@
+[project]
+name = "data-science-team"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "agno>=3.3.4",
+    "duckdb>=2.0.1",
+    "fastapi[standard]>=0.168.1",
+    "groq>=1.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openai>=3.69.1",
+    "openrouter>=1.3.305",
+    "pandas>=3.1.2",
+    "pip>=26.3.1",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "unicorn>=2.1.4",
+]
