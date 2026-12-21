@@ -1,17 +1,18 @@
- agno 
- groq 
- python-dotenv 
- fastapi
- fastapi["standard"]
- uvicorn
- numpy
- pandas
- matplotlib
- seaborn
- scikit-lear
- pip
- duckdb
- sqlalchemy
- openrouter
- openai
+agno 
+groq 
+python-dotenv 
+fastapi
+fastapi["standard"]
+uvicorn
+numpy
+pandas
+matplotlib
+seaborn
+scikit-lear
+pip
+duckdb
+sqlalchemy
+openrouter
+openai
 sqlalchemy[asyncio]
+ddgs
